@@ -1,0 +1,5 @@
+# CUDA build and profiling outputs
+bin/
+*.ncu-rep
+*.nsys-rep
+*.sqlite
