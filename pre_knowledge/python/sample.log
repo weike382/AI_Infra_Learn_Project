@@ -1,0 +1,5 @@
+N=67108877, FP32, reference=37748743.312
+shared two-pass          455.903 us    588.80 GB/s sum=37748744.000 PASS
+shuffle two-pass         443.545 us    605.20 GB/s sum=37748744.000 PASS
+warp atomic              440.682 us    609.14 GB/s sum=37748752.000 PASS
+CUB DeviceReduce         421.542 us    636.79 GB/s sum=37748744.000 PASS

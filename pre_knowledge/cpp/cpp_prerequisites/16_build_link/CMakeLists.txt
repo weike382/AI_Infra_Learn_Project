@@ -1,0 +1,6 @@
+add_library(cpu_reduce STATIC src/reduce.cpp)
+target_include_directories(cpu_reduce PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_compile_features(cpu_reduce PUBLIC cxx_std_17)
+add_executable(16_build_link main.cpp)
+target_link_libraries(16_build_link PRIVATE cpu_reduce)
+add_test(NAME 16_build_link COMMAND 16_build_link)

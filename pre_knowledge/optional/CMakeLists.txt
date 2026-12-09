@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.18)
+project(Binding LANGUAGES CXX)
+find_package(Python COMPONENTS Interpreter Development REQUIRED)
+find_package(pybind11 CONFIG REQUIRED)
+pybind11_add_module(min_reduce binding.cpp)
+target_compile_features(min_reduce PRIVATE cxx_std_17)
